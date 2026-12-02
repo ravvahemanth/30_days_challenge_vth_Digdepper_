@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/hemanthravva/30_days_challenge_vth_Digdepper_/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/hemanthravva/30_days_challenge_vth_Digdepper_/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/hemanthravva/30_days_challenge_vth_Digdepper_/tree/master/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/hemanthravva/30_days_challenge_vth_Digdepper_/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/hemanthravva/30_days_challenge_vth_Digdepper_/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/hemanthravva/30_days_challenge_vth_Digdepper_/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/hemanthravva/30_days_challenge_vth_Digdepper_/tree/master/0523-continuous-subarray-sum) |
